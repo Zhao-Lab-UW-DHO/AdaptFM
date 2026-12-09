@@ -55,7 +55,7 @@ def main() -> None:
             "-n",
             ENV_NAME,
             f"python={PYTHON_VERSION}",
-            "micro_sam",
+            "micro_sam<2",
             "-y",
         ]
     )
