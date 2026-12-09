@@ -88,3 +88,12 @@ Use 'include' to specify the dataset you want to download. The folder name shoul
 ## <a id="contributing"></a>Contributing
 
 AdaptFM is built to easily integrate new benchmarking metrics, segmentation foundation models, 2D annotation algorithms and more! To contribute these components, check out the [Customizing AdaptFM](docs/customizing-adaptfm/index.md) page which details the kind of contributions that fit seamlessly into AdaptFM. For feature enhancements, bug fixes, and general guidelines, refer to the [Contribution Guide](docs/customizing-adaptfm/contributing.md).
+
+
+## <a id="citation"></a>Citation
+
+Please cite the following paper when using AdaptFM:
+
+```
+Bakhtiar, H., South, H., Heninger, E. et al. AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation. Nat Methods (2026). https://doi.org/10.1038/s41592-026-03417-y
+```
