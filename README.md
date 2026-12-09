@@ -95,5 +95,7 @@ AdaptFM is built to easily integrate new benchmarking metrics, segmentation foun
 Please cite the following paper when using AdaptFM:
 
 ```
-Bakhtiar, H., South, H., Heninger, E. et al. AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation. Nat Methods (2026). https://doi.org/10.1038/s41592-026-03417-y
+Bakhtiar, H., South, H., Heninger, E. et al.
+AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation.
+Nat Methods (2026). https://doi.org/10.1038/s41592-026-03417-y
 ```
